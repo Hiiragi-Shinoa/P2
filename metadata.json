@@ -1,0 +1,5 @@
+{
+  "name": "AI 驱动的文字角色扮演游戏",
+  "description": "一个基于 Gemini API 的动态文字角色扮演游戏引擎，玩家可以自定义世界观、角色和剧情，体验由 AI 实时生成和推进的沉浸式故事。",
+  "requestFramePermissions": []
+}
